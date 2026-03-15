@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">WeatherApp</string>
+    <string name="enter_city_hint">Enter city name</string>
+    <string name="get_weather_btn">Get Weather</string>
+    <string name="temp_format">Temp: %1$.1f °C</string>
+    <string name="humidity_format">Humidity: %1$d%%</string>
+    <string name="please_enter_city">Please enter a city</string>
+    <string name="weather_not_found">Weather not found</string>
+    <string name="error_fetching_weather">Error fetching weather</string>
+    <string name="weather_desc_format">Weather: %1$s</string>
+</resources>
